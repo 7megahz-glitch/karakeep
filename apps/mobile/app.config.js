@@ -131,7 +131,7 @@ export default {
         origin: false,
       },
       eas: {
-        projectId: "d6d14643-ad43-4cd3-902a-92c5944d5e45",
+        projectId: "c65055d0-1643-4945-bd68-f426e3c0d9cb",
       },
     },
   },
