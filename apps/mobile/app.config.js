@@ -11,7 +11,7 @@ export default {
           name: "Karakeep",
           scheme: "karakeep",
         }),
-    slug: "hoarder",
+    slug: "karakeep",
     version: "1.17.0",
     orientation: "portrait",
     icon: "./assets/icon.png",
